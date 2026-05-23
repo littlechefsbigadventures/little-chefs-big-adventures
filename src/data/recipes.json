@@ -1,0 +1,154 @@
+[
+  {
+    "id": "rainbow-crunch-sticks",
+    "title": "Rainbow Crunch Sticks",
+    "description": "Colorful veggie sticks with a creamy yogurt dip that makes every bite an adventure!",
+    "texture": ["crunchy", "crisp"],
+    "color": ["orange", "green", "red", "yellow"],
+    "temperature": ["cold"],
+    "ingredients": ["carrots", "celery", "bell peppers", "cucumber", "greek yogurt", "honey"],
+    "prepTime": "10 min",
+    "difficulty": "Easy",
+    "funFact": "Did you know? Carrots were originally purple! Dutch farmers grew orange ones to honor their king hundreds of years ago.",
+    "steps": [
+      "Wash all vegetables thoroughly",
+      "Cut carrots, celery, and peppers into stick shapes",
+      "Slice cucumber into rounds",
+      "Mix yogurt with a tiny drizzle of honey",
+      "Arrange sticks in a rainbow pattern and dip away!"
+    ]
+  },
+  {
+    "id": "sparkling-river-smoothie",
+    "title": "Sparkling River Smoothie",
+    "description": "A smooth, cool drink that sends a rush of nutrients down the Throat Chute!",
+    "texture": ["smooth"],
+    "color": ["blue", "purple"],
+    "temperature": ["cold", "frozen"],
+    "ingredients": ["blueberries", "banana", "spinach", "milk", "ice"],
+    "prepTime": "5 min",
+    "difficulty": "Easy",
+    "funFact": "Did you know? Blueberries are one of the only naturally blue foods in the world. They're like tiny treasure balls full of vitamins!",
+    "steps": [
+      "Add a handful of blueberries to the blender",
+      "Peel and break a banana into chunks",
+      "Add a small handful of spinach (you won't taste it!)",
+      "Pour in milk and add ice",
+      "Blend until smooth and sparkling!"
+    ]
+  },
+  {
+    "id": "tommy-toast-boats",
+    "title": "Tommy's Toast Boats",
+    "description": "Crispy toast topped with creamy avocado — like little boats sailing down the River of Life!",
+    "texture": ["crisp", "smooth"],
+    "color": ["green", "brown"],
+    "temperature": ["warm"],
+    "ingredients": ["whole wheat bread", "avocado", "cherry tomatoes", "lemon juice", "salt"],
+    "prepTime": "8 min",
+    "difficulty": "Easy",
+    "funFact": "Did you know? Avocados are actually a fruit, not a vegetable! They grow on trees and are sometimes called 'alligator pears' because of their bumpy green skin.",
+    "steps": [
+      "Toast the bread until golden and crispy",
+      "Mash the avocado with a fork in a bowl",
+      "Add a tiny squeeze of lemon juice",
+      "Spread the mashed avocado on toast",
+      "Cut cherry tomatoes in half and place on top like little passengers!"
+    ]
+  },
+  {
+    "id": "nutrient-fisherman-bites",
+    "title": "Nutrient Fisherman Bites",
+    "description": "Bite-sized energy balls that the Nutrient Fishermen would love to catch!",
+    "texture": ["squishy", "smooth"],
+    "color": ["brown", "yellow"],
+    "temperature": ["cold"],
+    "ingredients": ["oats", "peanut butter", "honey", "mini chocolate chips", "flaxseed"],
+    "prepTime": "15 min",
+    "difficulty": "Medium",
+    "funFact": "Did you know? Oats are a whole grain that gives your body slow, steady energy — like a calm, strong river current that keeps flowing all day long!",
+    "steps": [
+      "Mix oats, peanut butter, and honey in a big bowl",
+      "Add a sprinkle of flaxseed for extra nutrients",
+      "Toss in a few mini chocolate chips",
+      "Roll the mixture into small balls with your hands",
+      "Pop them in the fridge for 30 minutes and enjoy!"
+    ]
+  },
+  {
+    "id": "throat-chute-waterfall-pops",
+    "title": "Throat Chute Waterfall Pops",
+    "description": "Frozen fruit pops that rush down your Throat Chute like a refreshing waterfall!",
+    "texture": ["smooth", "crisp"],
+    "color": ["red", "orange", "yellow"],
+    "temperature": ["frozen"],
+    "ingredients": ["strawberries", "mango", "orange juice", "yogurt"],
+    "prepTime": "10 min + freeze time",
+    "difficulty": "Easy",
+    "funFact": "Did you know? When you eat frozen foods, your body works extra hard to warm them up — that means you're actually burning energy just by eating a popsicle!",
+    "steps": [
+      "Blend strawberries and mango until smooth",
+      "Mix in a splash of orange juice",
+      "Layer fruit blend and yogurt in popsicle molds",
+      "Insert sticks and freeze for 4+ hours",
+      "Run warm water on the outside of the mold to release!"
+    ]
+  },
+  {
+    "id": "crunchy-river-rocks",
+    "title": "Crunchy River Rocks",
+    "description": "Roasted chickpeas that crunch like little rocks at the bottom of a sparkling river!",
+    "texture": ["crunchy"],
+    "color": ["brown", "yellow"],
+    "temperature": ["warm"],
+    "ingredients": ["chickpeas", "olive oil", "paprika", "garlic powder", "salt"],
+    "prepTime": "35 min",
+    "difficulty": "Medium",
+    "funFact": "Did you know? Chickpeas are also called garbanzo beans! They're packed with protein, which helps your muscles grow strong like a river current.",
+    "steps": [
+      "Drain and rinse chickpeas, then pat very dry",
+      "Toss with olive oil, paprika, garlic powder, and salt",
+      "Spread on a baking sheet in a single layer",
+      "Bake at 400°F for 25-30 minutes, shaking halfway",
+      "Let cool for maximum crunch!"
+    ]
+  },
+  {
+    "id": "good-fuel-galaxy-bowl",
+    "title": "Good Fuel Galaxy Bowl",
+    "description": "A colorful smoothie bowl that looks like a galaxy of nutrients swirling through your river!",
+    "texture": ["smooth", "crunchy"],
+    "color": ["purple", "blue", "white"],
+    "temperature": ["cold", "frozen"],
+    "ingredients": ["acai packet", "banana", "granola", "coconut flakes", "blueberries", "chia seeds"],
+    "prepTime": "10 min",
+    "difficulty": "Easy",
+    "funFact": "Did you know? Chia seeds can absorb 12 times their weight in water! They're like tiny sponges that help keep your River of Life flowing smoothly.",
+    "steps": [
+      "Blend acai packet with half a frozen banana until thick",
+      "Pour into a bowl (it should be thick like soft-serve!)",
+      "Top with granola, coconut flakes, and blueberries",
+      "Sprinkle chia seeds on top like little stars",
+      "Eat with a spoon and enjoy the galaxy of flavors!"
+    ]
+  },
+  {
+    "id": "warm-river-soup",
+    "title": "Warm River Soup",
+    "description": "A gentle, warm soup that flows through your body like a cozy, sparkling river on a cold day.",
+    "texture": ["smooth"],
+    "color": ["orange"],
+    "temperature": ["warm", "hot"],
+    "ingredients": ["butternut squash", "carrots", "vegetable broth", "coconut milk", "ginger"],
+    "prepTime": "40 min",
+    "difficulty": "Medium",
+    "funFact": "Did you know? Butternut squash has more potassium than a banana! Potassium helps your heart beat steadily, keeping the River of Life pumping strong.",
+    "steps": [
+      "Peel and cube butternut squash and carrots",
+      "Simmer in vegetable broth until very soft (about 20 min)",
+      "Add a splash of coconut milk and a pinch of ginger",
+      "Blend until silky smooth",
+      "Serve warm with a swirl of coconut milk on top!"
+    ]
+  }
+]
